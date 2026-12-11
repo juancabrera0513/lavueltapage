@@ -1,16 +1,33 @@
-# React + Vite
+# La Vuelta Labs
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio del estudio: DiskoVolt (juego principal, en desarrollo), STOP y ¿Quién Soy? Biblia, más las políticas de privacidad y términos que enlazan las fichas de Google Play.
 
-Currently, two official plugins are available:
+React 19 + Vite + React Router. Sin librerías de UI: CSS propio y una fuente variable auto-hospedada.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev      # desarrollo
+npm run build    # genera dist/
+npm run preview  # sirve dist/ localmente
+```
 
-## React Compiler
+## Dónde está cada cosa
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Qué | Dónde |
+| --- | --- |
+| Textos del sitio (inicio, menú, contacto, pie) | `src/content/site.js` |
+| Textos y datos de DiskoVolt (slammers, sedes, series) | `src/content/diskovolt.js` |
+| STOP y ¿Quién Soy? Biblia | `src/content/games.js` |
+| Políticas y términos (texto legal) | `src/content/legal.js` |
+| Correo, enlaces de Google Play y de DiskoVolt | `src/content/links.js` |
+| Imágenes y video | `public/media/` |
 
-## Expanding the ESLint configuration
+Todo el texto existe en español (`es`) y en inglés (`en`). El idioma se detecta del navegador y se guarda al cambiarlo.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Enlaces de DiskoVolt:** cuando tengas la página de Steam, el Discord o el Kickstarter, pon la URL en `DISKOVOLT_LINKS` (`src/content/links.js`) y el botón aparece solo.
+
+## Rutas
+
+`/`, `/diskovolt`, `/stop`, `/quien-soy-biblia`, `/contact`, `/support/stop`, `/privacy/stop`, `/terms/stop`, `/privacy/quien-soy-biblia` (alias: `/privacy/bible-game`, `/privacidad/juego-biblia`).
+
+Las URLs de políticas no deben cambiar: están registradas en Google Play.

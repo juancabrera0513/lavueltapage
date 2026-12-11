@@ -1,39 +1,51 @@
 import { Link } from "react-router-dom";
-import { useMemo } from "react";
+import { useContent } from "../i18n/LanguageContext";
+import { site } from "../content/site";
+import { CONTACT_EMAIL } from "../content/links";
 
-export default function Footer({ t }) {
-  const year = useMemo(() => new Date().getFullYear(), []);
+const YEAR = new Date().getFullYear();
+
+export default function Footer() {
+  const t = useContent(site);
 
   return (
     <footer className="site-footer">
-      <div className="container footer-grid">
-        <div className="footer-brand">
-          <strong>La Vuelta Labs</strong>
-          <p>{t.footer.text}</p>
+      <div className="container site-footer__grid">
+        <div className="site-footer__brand">
+          <img src="/media/brand/la-vuelta-labs.webp" alt="La Vuelta Labs" width="160" height="35" loading="lazy" />
+          <p>{t.footer.tagline}</p>
+          <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         </div>
 
-        <nav className="footer-col" aria-label="Games">
-          <span className="footer-col-heading">{t.footer.gamesHeading}</span>
-          <Link to="/stop">{t.nav.stop}</Link>
-          <Link to="/quien-soy-biblia">{t.nav.bible}</Link>
+        <nav aria-label={t.footer.games}>
+          <h2>{t.footer.games}</h2>
+          <ul>
+            <li><Link to="/diskovolt">DiskoVolt</Link></li>
+            <li><Link to="/stop">STOP</Link></li>
+            <li><Link to="/quien-soy-biblia">¿Quién Soy? Biblia</Link></li>
+          </ul>
         </nav>
 
-        <nav className="footer-col" aria-label="Legal">
-          <span className="footer-col-heading">{t.footer.legalHeading}</span>
-          <Link to="/privacy/stop">{t.footer.stopPrivacy}</Link>
-          <Link to="/terms/stop">{t.footer.stopTerms}</Link>
-          <Link to="/privacy/quien-soy-biblia">{t.footer.biblePrivacyShort}</Link>
+        <nav aria-label={t.footer.legal}>
+          <h2>{t.footer.legal}</h2>
+          <ul>
+            <li><Link to="/privacy/stop">{t.footer.stopPrivacy}</Link></li>
+            <li><Link to="/terms/stop">{t.footer.stopTerms}</Link></li>
+            <li><Link to="/privacy/quien-soy-biblia">{t.footer.biblePrivacy}</Link></li>
+          </ul>
         </nav>
 
-        <nav className="footer-col" aria-label="Company">
-          <span className="footer-col-heading">{t.footer.companyHeading}</span>
-          <Link to="/support/stop">{t.nav.support}</Link>
-          <Link to="/contact">{t.nav.contact}</Link>
+        <nav aria-label={t.footer.studio}>
+          <h2>{t.footer.studio}</h2>
+          <ul>
+            <li><Link to="/support/stop">{t.footer.support}</Link></li>
+            <li><Link to="/contact">{t.footer.contact}</Link></li>
+          </ul>
         </nav>
       </div>
 
-      <div className="container copyright">
-        © {year} La Vuelta Labs. {t.footer.rights}
+      <div className="container site-footer__legal">
+        <p>© {YEAR} La Vuelta Labs. {t.footer.rights}</p>
       </div>
     </footer>
   );

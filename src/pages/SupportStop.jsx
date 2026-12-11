@@ -1,22 +1,48 @@
-import { CONTACT_EMAIL } from "../data/copy";
-import InfoRow from "../components/InfoRow";
+import { useContent } from "../i18n/LanguageContext";
+import { site } from "../content/site";
+import { CONTACT_EMAIL, mailto } from "../content/links";
+import usePageMeta from "../components/usePageMeta";
+import Icon from "../components/Icon";
+import "../styles/simple.css";
 
-export default function SupportStop({ t }) {
+export default function SupportStop() {
+  const t = useContent(site).support;
+  usePageMeta({ title: t.metaTitle, description: t.intro, image: "/media/stop/icon.webp" });
+
   return (
-    <section className="simple-page">
-      <div className="container simple-card">
-        <p className="eyebrow">La Vuelta Labs</p>
-        <h1>{t.support.title}</h1>
-        <p>{t.support.intro}</p>
+    <section className="simple">
+      <div className="container simple__card">
+        <img className="simple__icon" src="/media/stop/icon.webp" alt="" width="72" height="72" />
+        <p className="eyebrow">{t.eyebrow}</p>
+        <h1>{t.title}</h1>
+        <p className="simple__intro">{t.intro}</p>
 
-        <div className="info-list">
-          <InfoRow label={t.support.emailLabel} value={CONTACT_EMAIL} isEmail />
-          <InfoRow label={t.support.appName} value="STOP" />
-          <InfoRow label={t.support.developer} value="La Vuelta Labs" />
-        </div>
+        <dl className="simple__facts">
+          <div>
+            <dt>{t.emailLabel}</dt>
+            <dd><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></dd>
+          </div>
+          <div>
+            <dt>{t.appName}</dt>
+            <dd>STOP</dd>
+          </div>
+          <div>
+            <dt>{t.developer}</dt>
+            <dd>La Vuelta Labs</dd>
+          </div>
+        </dl>
 
-        <a className="btn btn-primary" href={`mailto:${CONTACT_EMAIL}`}>
-          {t.common.emailUs}
+        <h2>{t.tipsTitle}</h2>
+        <ul className="simple__tips">
+          {t.tips.map((tip) => (
+            <li key={tip}>
+              <Icon name="check" size={18} /> {tip}
+            </li>
+          ))}
+        </ul>
+
+        <a className="btn btn--ink" href={mailto(t.subject)}>
+          <Icon name="mail" size={18} /> {t.cta}
         </a>
       </div>
     </section>

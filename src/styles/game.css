@@ -1,0 +1,296 @@
+/* ==========================================================================
+   Mobile game pages (STOP, ¿Quién Soy? Biblia). Themed by --hero-*, --accent.
+   ========================================================================== */
+
+.game-page--stop {
+  --hero-bg: #ffc93c;
+  --hero-fg: var(--ink);
+  --hero-muted: #4b3a0f;
+  --accent: #e8322b;
+  --accent-soft: #fff1c9;
+}
+
+.game-page--bible {
+  --hero-bg: #12302b;
+  --hero-fg: #f6ecd2;
+  --hero-muted: #c9c0a6;
+  --accent: #1f7a5c;
+  --accent-soft: #e6f2ec;
+}
+
+.game-page .eyebrow {
+  color: var(--accent);
+}
+
+/* ---------- Hero ---------- */
+
+.game-hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(40px, 7vw, 88px);
+  background: var(--hero-bg);
+  color: var(--hero-fg);
+  border-bottom: 2px solid var(--ink);
+}
+
+.game-page--stop .game-hero {
+  background-image: radial-gradient(rgba(16, 19, 43, 0.08) 1.2px, transparent 1.8px);
+  background-size: 18px 18px;
+}
+
+.game-page--bible .game-hero {
+  background-image: radial-gradient(circle at 80% 30%, rgba(233, 185, 73, 0.18), transparent 50%);
+}
+
+.game-hero .eyebrow {
+  color: var(--hero-fg);
+}
+
+.game-page--bible .game-hero .eyebrow {
+  color: #e9b949;
+}
+
+.game-hero__grid {
+  display: grid;
+  gap: 48px;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .game-hero__grid {
+    grid-template-columns: 1.3fr 0.7fr;
+  }
+}
+
+.game-hero__copy {
+  display: grid;
+  gap: 18px;
+  justify-items: start;
+}
+
+.game-hero__icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 24px;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.game-hero h1 {
+  font-size: clamp(3rem, 8vw, 5.6rem);
+  line-height: 0.95;
+}
+
+.game-hero__tagline {
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  font-weight: 750;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.game-hero__intro {
+  max-width: 560px;
+  font-size: 1.15rem;
+  color: var(--hero-muted);
+}
+
+.game-hero .btn-row {
+  margin-top: 8px;
+}
+
+.game-page--bible .store-btn {
+  --accent: #e9b949;
+}
+
+.game-hero__device {
+  display: grid;
+  justify-items: center;
+}
+
+/* Phone frame around the store screenshots */
+.phone {
+  width: min(270px, 70vw);
+  padding: 10px;
+  border-radius: 40px;
+  background: var(--ink);
+  box-shadow: 10px 10px 0 var(--accent), 0 30px 60px -20px rgba(0, 0, 0, 0.5);
+  transform: rotate(3deg);
+}
+
+.phone img {
+  width: 100%;
+  border-radius: 30px;
+}
+
+.phone--small {
+  width: 150px;
+  padding: 6px;
+  border-radius: 24px;
+  box-shadow: 6px 6px 0 var(--accent);
+  transform: none;
+}
+
+.phone--small img {
+  border-radius: 18px;
+}
+
+/* ---------- How to play ---------- */
+
+.how-steps {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  counter-reset: step;
+}
+
+.how-steps li {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding: 26px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-lg);
+  background: var(--card);
+}
+
+.how-steps__num {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.how-steps h3 {
+  font-size: 1.35rem;
+}
+
+.how-steps p {
+  color: var(--muted);
+}
+
+/* ---------- Features ---------- */
+
+.game-features {
+  background: var(--accent-soft);
+  border-block: 2px solid var(--ink);
+}
+
+.game-features__grid {
+  display: grid;
+  gap: 48px;
+}
+
+@media (min-width: 960px) {
+  .game-features__grid {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 72px;
+  }
+}
+
+.game-features__grid > header {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+
+.game-features__grid > header h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.game-features__shots {
+  display: flex;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.feature-list {
+  display: grid;
+  gap: 4px;
+}
+
+@media (min-width: 640px) {
+  .feature-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 32px;
+  }
+}
+
+.feature-list li {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.feature-list svg {
+  margin-top: 3px;
+  color: var(--accent);
+}
+
+.feature-list h3 {
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.feature-list p {
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+/* ---------- Bottom ---------- */
+
+.game-bottom {
+  display: grid;
+  gap: 24px;
+}
+
+@media (min-width: 860px) {
+  .game-bottom {
+    grid-template-columns: 1.4fr 1fr;
+  }
+}
+
+.game-bottom > * {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  justify-items: start;
+  padding: clamp(24px, 4vw, 40px);
+  border: 2px solid var(--ink);
+  border-radius: var(--r-lg);
+  background: var(--card);
+}
+
+.game-bottom h2 {
+  font-size: 1.7rem;
+}
+
+.game-bottom__next p {
+  color: var(--muted);
+  max-width: 48ch;
+}
+
+.game-bottom__links ul {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+}
+
+.game-bottom__links a {
+  display: block;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.game-bottom__links a:hover {
+  color: var(--accent);
+}

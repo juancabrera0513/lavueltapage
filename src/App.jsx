@@ -1,50 +1,62 @@
-import { Route, Routes } from "react-router-dom";
-import { useEffect, useState } from "react";
-
-import { copy } from "./data/copy";
-
+import { Suspense, lazy, useEffect } from "react";
+import { Route, Routes, useLocation } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
-
-import BibleGamePage from "./pages/BibleGamePage";
 import Home from "./pages/Home";
-import StopPage from "./pages/StopPage";
-import PrivacyBibleGame from "./pages/PrivacyBibleGame";
-import PrivacyStop from "./pages/PrivacyStop";
-import TermsStop from "./pages/TermsStop";
-import SupportStop from "./pages/SupportStop";
-import Contact from "./pages/Contact";
-import NotFound from "./pages/NotFound";
+
+// Everything but the home page loads on demand.
+const DiskoVolt = lazy(() => import("./pages/DiskoVolt"));
+const GamePage = lazy(() => import("./pages/GamePage"));
+const LegalPage = lazy(() => import("./pages/LegalPage"));
+const SupportStop = lazy(() => import("./pages/SupportStop"));
+const Contact = lazy(() => import("./pages/Contact"));
+const NotFound = lazy(() => import("./pages/NotFound"));
+
+function ScrollManager() {
+  const { pathname, hash } = useLocation();
+  useEffect(() => {
+    if (hash) {
+      // Lazy pages may not be rendered yet; retry briefly until the target exists.
+      let tries = 0;
+      const id = decodeURIComponent(hash.slice(1));
+      const seek = () => {
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ block: "start" });
+        else if (tries++ < 20) setTimeout(seek, 50);
+      };
+      seek();
+    } else {
+      // "instant" overrides the global smooth scrolling: a new page should just start at the top.
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    }
+  }, [pathname, hash]);
+  return null;
+}
 
 export default function App() {
-  const [lang, setLang] = useState("en");
-  const t = copy[lang];
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-  }, [lang]);
-
   return (
-    <div className="site-shell">
-      <Header lang={lang} setLang={setLang} t={t} />
-
-      <main>
-        <Routes>
-          <Route path="/" element={<Home t={t} />} />
-          <Route path="/stop" element={<StopPage t={t} />} />
-          <Route path="/quien-soy-biblia" element={<BibleGamePage t={t} />} />
-          <Route path="/privacy/quien-soy-biblia" element={<PrivacyBibleGame t={t} />} />
-          <Route path="/privacy/bible-game" element={<PrivacyBibleGame t={t} />} />
-          <Route path="/privacidad/juego-biblia" element={<PrivacyBibleGame t={t} />} />
-          <Route path="/privacy/stop" element={<PrivacyStop t={t} />} />
-          <Route path="/terms/stop" element={<TermsStop t={t} />} />
-          <Route path="/support/stop" element={<SupportStop t={t} />} />
-          <Route path="/contact" element={<Contact t={t} />} />
-          <Route path="*" element={<NotFound t={t} />} />
-        </Routes>
+    <>
+      <ScrollManager />
+      <Header />
+      <main id="main" tabIndex={-1}>
+        <Suspense fallback={<div className="page-loading" aria-hidden="true" />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/diskovolt" element={<DiskoVolt />} />
+            <Route path="/stop" element={<GamePage gameId="stop" />} />
+            <Route path="/quien-soy-biblia" element={<GamePage gameId="bible" />} />
+            <Route path="/privacy/stop" element={<LegalPage doc="stopPrivacy" />} />
+            <Route path="/terms/stop" element={<LegalPage doc="stopTerms" />} />
+            <Route path="/privacy/quien-soy-biblia" element={<LegalPage doc="biblePrivacy" />} />
+            <Route path="/privacy/bible-game" element={<LegalPage doc="biblePrivacy" />} />
+            <Route path="/privacidad/juego-biblia" element={<LegalPage doc="biblePrivacy" />} />
+            <Route path="/support/stop" element={<SupportStop />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
       </main>
-
-      <Footer t={t} />
-    </div>
+      <Footer />
+    </>
   );
 }
