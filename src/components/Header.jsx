@@ -32,6 +32,7 @@ export default function Header() {
     { to: "/diskovolt", label: t.nav.diskovolt, featured: true },
     { to: "/stop", label: t.nav.stop },
     { to: "/quien-soy-biblia", label: t.nav.bible },
+    { to: "/about", label: t.nav.about },
     { to: "/contact", label: t.nav.contact }
   ];
 

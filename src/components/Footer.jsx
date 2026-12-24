@@ -38,6 +38,7 @@ export default function Footer() {
         <nav aria-label={t.footer.studio}>
           <h2>{t.footer.studio}</h2>
           <ul>
+            <li><Link to="/about">{t.footer.about}</Link></li>
             <li><Link to="/support/stop">{t.footer.support}</Link></li>
             <li><Link to="/contact">{t.footer.contact}</Link></li>
           </ul>

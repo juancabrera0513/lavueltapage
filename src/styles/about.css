@@ -1,0 +1,194 @@
+/* ==========================================================================
+   About us: who we are, mission, vision, purpose, values.
+   ========================================================================== */
+
+/* ---------- Hero ---------- */
+
+.about-hero,
+.about-closing {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.about-hero__rays,
+.about-closing__rays {
+  z-index: -1;
+}
+
+.about-hero__inner {
+  display: grid;
+  gap: 22px;
+  justify-items: start;
+  padding-block: clamp(80px, 13vw, 170px);
+}
+
+.about-hero__title {
+  font-size: clamp(2.6rem, 7.2vw, 5.6rem);
+  line-height: 1.02;
+  max-width: 18ch;
+  letter-spacing: -0.02em;
+}
+
+.about-hero__intro {
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  color: var(--on-night-muted);
+  max-width: 56ch;
+}
+
+/* ---------- Who we are ---------- */
+
+.about-who {
+  display: grid;
+  gap: 28px 72px;
+}
+
+@media (min-width: 960px) {
+  .about-who {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .about-who header {
+    position: sticky;
+    top: calc(var(--header-h) + 32px);
+    align-self: start;
+  }
+}
+
+.about-who header {
+  display: grid;
+  gap: 14px;
+}
+
+.about-who h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.about-who__body {
+  display: grid;
+  gap: 20px;
+  color: var(--ink-2);
+  font-size: 1.1rem;
+}
+
+.about-note {
+  margin-top: 12px;
+  padding: 24px 28px;
+  border-left: 4px solid var(--brand);
+  background: var(--card);
+  border-radius: 0 var(--r) var(--r) 0;
+  display: grid;
+  gap: 8px;
+}
+
+.about-note h3 {
+  font-size: 1.3rem;
+  color: var(--ink);
+}
+
+/* ---------- Mission & vision ---------- */
+
+.about-mv {
+  display: grid;
+  gap: 24px;
+}
+
+@media (min-width: 800px) {
+  .about-mv {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.about-mv__card {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  padding: clamp(28px, 4.5vw, 52px);
+  border: 2px solid var(--ink);
+  border-radius: var(--r-lg);
+  background: var(--card);
+}
+
+.about-mv__card--night {
+  border-color: var(--night);
+  background-color: var(--night);
+  color: var(--on-night);
+}
+
+.about-mv__text {
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+/* ---------- Purpose ---------- */
+
+.about-purpose {
+  display: grid;
+  gap: 20px;
+  justify-items: start;
+}
+
+.about-purpose__body {
+  display: grid;
+  gap: 16px;
+  max-width: 62ch;
+  font-size: clamp(1.125rem, 1.6vw, 1.3rem);
+  color: var(--ink-2);
+}
+
+/* ---------- Values ---------- */
+
+.about-values {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.about-values li {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  padding-top: 22px;
+  border-top: 2px solid var(--ink);
+}
+
+.about-values__num {
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.about-values h3 {
+  font-size: 1.6rem;
+}
+
+.about-values p {
+  color: var(--muted);
+}
+
+/* ---------- Closing ---------- */
+
+.about-closing {
+  margin-top: clamp(40px, 6vw, 72px);
+}
+
+.about-closing__inner {
+  display: grid;
+  gap: 22px;
+  justify-items: start;
+  padding-block: clamp(72px, 11vw, 140px);
+}
+
+.about-closing__quote {
+  font-size: clamp(1.7rem, 3.8vw, 3rem);
+  font-weight: 750;
+  line-height: 1.15;
+  max-width: 28ch;
+  letter-spacing: -0.01em;
+}
+
+.about-closing__sign {
+  color: var(--volt);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}

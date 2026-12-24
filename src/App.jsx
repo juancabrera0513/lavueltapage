@@ -10,6 +10,7 @@ const GamePage = lazy(() => import("./pages/GamePage"));
 const LegalPage = lazy(() => import("./pages/LegalPage"));
 const SupportStop = lazy(() => import("./pages/SupportStop"));
 const Contact = lazy(() => import("./pages/Contact"));
+const About = lazy(() => import("./pages/About"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 function ScrollManager() {
@@ -52,6 +53,8 @@ export default function App() {
             <Route path="/privacidad/juego-biblia" element={<LegalPage doc="biblePrivacy" />} />
             <Route path="/support/stop" element={<SupportStop />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/nosotros" element={<About />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

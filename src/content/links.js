@@ -1,6 +1,6 @@
 // Single place for every external link and contact address on the site.
 
-export const CONTACT_EMAIL = "admin@domiwebsites.com";
+export const CONTACT_EMAIL = "contact@lavueltalabs.com";
 
 export const STOP_PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.domiwebsites.stopgame";

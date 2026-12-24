@@ -78,6 +78,9 @@ export default function Home() {
             {h.studioTitle}
           </h2>
           <p className="lede">{h.studioText}</p>
+          <Link className="link-arrow" to="/about">
+            {h.studioCta} <Icon name="arrow" size={18} />
+          </Link>
         </div>
       </section>
 
@@ -87,6 +90,7 @@ export default function Home() {
           <header className="section-head">
             <p className="eyebrow">{h.gamesEyebrow}</p>
             <h2 id="home-games-title">{h.gamesTitle}</h2>
+            <p className="section-head__text">{h.gamesText}</p>
           </header>
 
           <div className="game-cards">
@@ -169,16 +173,22 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Principles */}
+      {/* Core values */}
       <section className="section" aria-labelledby="home-principles-title">
         <div className="container">
-          <header className="section-head">
-            <p className="eyebrow" id="home-principles-title">
-              {h.principlesEyebrow}
-            </p>
+          <header className="section-head section-head--split">
+            <div>
+              <p className="eyebrow">{h.principlesEyebrow}</p>
+              <h2 id="home-principles-title">{h.principlesTitle}</h2>
+            </div>
+            <div>
+              <Link className="link-arrow" to="/about">
+                {h.principlesCta} <Icon name="arrow" size={18} />
+              </Link>
+            </div>
           </header>
           <ul className="principles">
-            {h.principles.map((p, i) => (
+            {t.values.map((p, i) => (
               <li key={p.title}>
                 <span className="principles__num">0{i + 1}</span>
                 <h3>{p.title}</h3>

@@ -178,7 +178,13 @@
 }
 
 .home-studio__inner .display {
-  max-width: 14ch;
+  max-width: 20ch;
+}
+
+.section-head__text {
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 62ch;
 }
 
 /* ---------- Game cards ---------- */
