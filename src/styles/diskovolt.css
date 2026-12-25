@@ -478,10 +478,6 @@
   color: var(--muted);
 }
 
-.dv-section--paper .eyebrow {
-  color: var(--hot);
-}
-
 .series {
   display: grid;
   gap: 24px;

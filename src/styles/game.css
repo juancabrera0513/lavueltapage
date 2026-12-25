@@ -18,10 +18,6 @@
   --accent-soft: #e6f2ec;
 }
 
-.game-page .eyebrow {
-  color: var(--accent);
-}
-
 /* ---------- Hero ---------- */
 
 .game-hero {
@@ -40,14 +36,6 @@
 
 .game-page--bible .game-hero {
   background-image: radial-gradient(circle at 80% 30%, rgba(233, 185, 73, 0.18), transparent 50%);
-}
-
-.game-hero .eyebrow {
-  color: var(--hero-fg);
-}
-
-.game-page--bible .game-hero .eyebrow {
-  color: #e9b949;
 }
 
 .game-hero__grid {

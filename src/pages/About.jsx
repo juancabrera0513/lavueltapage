@@ -17,7 +17,6 @@ export default function About() {
       <section className="about-hero dv-surface" aria-labelledby="about-title">
         <div className="rays about-hero__rays" aria-hidden="true" />
         <div className="container about-hero__inner">
-          <p className="eyebrow eyebrow--volt">{t.eyebrow}</p>
           <h1 id="about-title" className="about-hero__title">
             {t.title}
           </h1>
@@ -29,7 +28,6 @@ export default function About() {
       <section className="section" aria-labelledby="about-who-title">
         <div className="container about-who">
           <header>
-            <p className="eyebrow">{t.whoEyebrow}</p>
             <h2 id="about-who-title">{t.whoTitle}</h2>
           </header>
           <div className="about-who__body">
@@ -50,11 +48,11 @@ export default function About() {
       <section className="section section--tight" aria-label={`${t.missionLabel} · ${t.visionLabel}`}>
         <div className="container about-mv">
           <article className="about-mv__card">
-            <p className="eyebrow">{t.missionLabel}</p>
+            <h2 className="about-mv__label">{t.missionLabel}</h2>
             <p className="about-mv__text">{t.mission}</p>
           </article>
           <article className="about-mv__card about-mv__card--night dv-surface">
-            <p className="eyebrow eyebrow--volt">{t.visionLabel}</p>
+            <h2 className="about-mv__label about-mv__label--volt">{t.visionLabel}</h2>
             <p className="about-mv__text">{t.vision}</p>
           </article>
         </div>
@@ -63,7 +61,6 @@ export default function About() {
       {/* Purpose */}
       <section className="section" aria-labelledby="about-purpose-title">
         <div className="container about-purpose">
-          <p className="eyebrow">{t.purposeEyebrow}</p>
           <h2 id="about-purpose-title" className="display">
             {t.purposeTitle}
           </h2>
@@ -79,7 +76,6 @@ export default function About() {
       <section className="section section--tight" aria-labelledby="about-values-title">
         <div className="container">
           <header className="section-head">
-            <p className="eyebrow">{t.valuesEyebrow}</p>
             <h2 id="about-values-title">{t.valuesTitle}</h2>
           </header>
           <ul className="about-values">

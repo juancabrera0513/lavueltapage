@@ -187,3 +187,12 @@
   letter-spacing: -0.01em;
 }
 
+
+.about-mv__label {
+  font-size: 1.5rem;
+  color: var(--brand);
+}
+
+.about-mv__label--volt {
+  color: var(--volt);
+}

@@ -14,7 +14,6 @@ export default function NotFound() {
         <div className="flip-tazo" aria-hidden="true">
           <span>404</span>
         </div>
-        <p className="eyebrow">{t.eyebrow}</p>
         <h1>{t.title}</h1>
         <p className="simple__intro">{t.text}</p>
         <Link className="btn btn--ink" to="/">

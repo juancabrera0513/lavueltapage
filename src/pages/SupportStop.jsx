@@ -13,7 +13,6 @@ export default function SupportStop() {
     <section className="simple">
       <div className="container simple__card">
         <img className="simple__icon" src="/media/stop/icon.webp" alt="" width="72" height="72" />
-        <p className="eyebrow">{t.eyebrow}</p>
         <h1>{t.title}</h1>
         <p className="simple__intro">{t.intro}</p>
 

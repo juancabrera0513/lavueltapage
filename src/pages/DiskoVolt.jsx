@@ -80,7 +80,6 @@ export default function DiskoVolt() {
       <section className="dv-section" aria-labelledby="dv-how-title">
         <div className="container">
           <header className="section-head">
-            <p className="eyebrow eyebrow--volt">{t.how.eyebrow}</p>
             <h2 id="dv-how-title">{t.how.title}</h2>
           </header>
 
@@ -104,7 +103,6 @@ export default function DiskoVolt() {
         <div className="container">
           <header className="section-head section-head--split">
             <div>
-              <p className="eyebrow eyebrow--volt">{t.story.eyebrow}</p>
               <h2 id="dv-story-title">{t.story.title}</h2>
             </div>
             <blockquote className="dv-quote">
@@ -151,7 +149,6 @@ export default function DiskoVolt() {
         <div className="container">
           <header className="section-head section-head--split">
             <div>
-              <p className="eyebrow">{t.collection.eyebrow}</p>
               <h2 id="dv-collection-title">{t.collection.title}</h2>
             </div>
             <p>{t.collection.text}</p>
@@ -209,7 +206,6 @@ export default function DiskoVolt() {
         <div className="container">
           <header className="section-head section-head--split">
             <div>
-              <p className="eyebrow eyebrow--volt">{t.slammers.eyebrow}</p>
               <h2 id="dv-slammers-title">{t.slammers.title}</h2>
             </div>
             <p>{t.slammers.text}</p>
@@ -222,7 +218,6 @@ export default function DiskoVolt() {
       <section className="dv-section dv-section--physics" aria-labelledby="dv-physics-title">
         <div className="container dv-physics">
           <div>
-            <p className="eyebrow eyebrow--volt">{t.physics.eyebrow}</p>
             <h2 id="dv-physics-title">{t.physics.title}</h2>
             <p>{t.physics.text}</p>
           </div>
@@ -244,7 +239,6 @@ export default function DiskoVolt() {
       <section className="dv-section" aria-labelledby="dv-modes-title">
         <div className="container">
           <header className="section-head">
-            <p className="eyebrow eyebrow--volt">{t.modes.eyebrow}</p>
             <h2 id="dv-modes-title">{t.modes.title}</h2>
           </header>
           <ul className="dv-modes">
@@ -271,7 +265,6 @@ export default function DiskoVolt() {
         <div className="container">
           <header className="section-head section-head--split">
             <div>
-              <p className="eyebrow eyebrow--volt">{t.tables.eyebrow}</p>
               <h2 id="dv-tables-title">{t.tables.title}</h2>
             </div>
             <p>{t.tables.text}</p>

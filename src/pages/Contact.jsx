@@ -12,7 +12,6 @@ export default function Contact() {
   return (
     <section className="simple">
       <div className="container simple__card">
-        <p className="eyebrow">{t.eyebrow}</p>
         <h1>{t.title}</h1>
         <p className="simple__intro">{t.intro}</p>
 

@@ -22,7 +22,6 @@ export default function LegalPage({ doc }) {
     <article className="legal">
       <div className="container legal__inner">
         <header className="legal__head">
-          <p className="eyebrow">La Vuelta Labs</p>
           <h1>{t.title}</h1>
           <p className="legal__intro">{t.intro}</p>
           {t.appInfo && <p className="legal__meta">{t.appInfo}</p>}

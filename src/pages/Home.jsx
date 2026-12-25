@@ -73,7 +73,6 @@ export default function Home() {
       {/* Studio intro */}
       <section className="section home-studio" aria-labelledby="home-studio-title">
         <div className="container home-studio__inner">
-          <p className="eyebrow">{h.studioEyebrow}</p>
           <h2 id="home-studio-title" className="display">
             {h.studioTitle}
           </h2>
@@ -88,7 +87,6 @@ export default function Home() {
       <section className="section section--tight" id="juegos" aria-labelledby="home-games-title">
         <div className="container">
           <header className="section-head">
-            <p className="eyebrow">{h.gamesEyebrow}</p>
             <h2 id="home-games-title">{h.gamesTitle}</h2>
             <p className="section-head__text">{h.gamesText}</p>
           </header>
@@ -148,7 +146,6 @@ export default function Home() {
         <div className="container">
           <header className="section-head section-head--split">
             <div>
-              <p className="eyebrow eyebrow--volt">{h.dvEyebrow}</p>
               <h2 id="home-road-title">{h.dvTitle}</h2>
             </div>
             <div>
@@ -178,7 +175,6 @@ export default function Home() {
         <div className="container">
           <header className="section-head section-head--split">
             <div>
-              <p className="eyebrow">{h.principlesEyebrow}</p>
               <h2 id="home-principles-title">{h.principlesTitle}</h2>
             </div>
             <div>

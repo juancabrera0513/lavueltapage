@@ -21,7 +21,6 @@ export default function GamePage({ gameId }) {
         <div className="container game-hero__grid">
           <div className="game-hero__copy">
             <img className="game-hero__icon" src={game.icon} alt="" width="104" height="104" />
-            <p className="eyebrow">{t.eyebrow}</p>
             <h1 id="game-title">{game.name}</h1>
             <p className="game-hero__tagline">{t.tagline}</p>
             <p className="game-hero__intro">{t.intro}</p>
@@ -41,8 +40,7 @@ export default function GamePage({ gameId }) {
       <section className="section" aria-labelledby="game-how">
         <div className="container">
           <header className="section-head">
-            <p className="eyebrow">{t.howTitle}</p>
-            <h2 id="game-how" className="visually-hidden">
+            <h2 id="game-how">
               {t.howTitle}
             </h2>
           </header>
@@ -61,7 +59,6 @@ export default function GamePage({ gameId }) {
       <section className="section game-features" aria-labelledby="game-features">
         <div className="container game-features__grid">
           <header>
-            <p className="eyebrow">{t.featuresTitle}</p>
             <h2 id="game-features">{t.tagline}</h2>
             <div className="game-features__shots">
               {rest.map((s, i) => (
