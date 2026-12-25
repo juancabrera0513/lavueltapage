@@ -478,78 +478,6 @@
   color: var(--muted);
 }
 
-.series {
-  display: grid;
-  gap: 24px;
-}
-
-@media (min-width: 900px) {
-  .series {
-    grid-template-columns: 1fr 1.6fr;
-  }
-}
-
-.series__group {
-  padding: clamp(24px, 3vw, 32px);
-  border: 2px solid var(--ink);
-  border-radius: var(--r-lg);
-  background: var(--card);
-}
-
-.series__group h3 {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-  margin-bottom: 20px;
-  font-size: 1.3rem;
-}
-
-.series__group h3 span {
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--muted);
-  white-space: nowrap;
-}
-
-.series__group ul {
-  display: grid;
-  gap: 4px 24px;
-}
-
-@media (min-width: 600px) {
-  .series__group--skill ul {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-.series__group li {
-  display: grid;
-  grid-template-columns: 22px 1fr;
-  column-gap: 12px;
-  padding: 10px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.series__group li::before {
-  content: "";
-  grid-row: span 2;
-  width: 22px;
-  height: 22px;
-  margin-top: 2px;
-  border-radius: 50%;
-  border: 2px solid var(--ink);
-  background: radial-gradient(circle, var(--volt) 0 35%, var(--hot) 36% 100%);
-}
-
-.series__group--skill li::before {
-  background: radial-gradient(circle, #fff 0 35%, var(--electric) 36% 100%);
-}
-
-.series__group li span {
-  color: var(--muted);
-  font-size: 0.95rem;
-}
 
 .workshop {
   display: grid;
@@ -761,7 +689,6 @@
 
 @media (min-width: 960px) {
   .dv-physics {
-    grid-template-columns: 1fr 1fr;
     gap: 72px;
   }
 }
@@ -778,42 +705,11 @@
   max-width: 52ch;
 }
 
-.spec-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
 
-.spec-grid > div {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding: 22px;
-  border: 1.5px dashed rgba(97, 145, 255, 0.6);
-  border-radius: var(--r);
-  background: rgba(12, 26, 74, 0.7);
-}
 
-.spec-grid dd {
-  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
-  font-weight: 800;
-  line-height: 1;
-  color: #fff;
-}
 
-.spec-grid dt {
-  display: grid;
-  gap: 2px;
-}
 
-.spec-grid dt strong {
-  color: var(--volt);
-}
 
-.spec-grid dt span {
-  font-size: 0.9rem;
-  color: #c4d0f5;
-}
 
 /* ---------- Modes ---------- */
 

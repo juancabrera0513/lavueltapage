@@ -154,35 +154,6 @@ export default function DiskoVolt() {
             <p>{t.collection.text}</p>
           </header>
 
-          <div className="series">
-            <div className="series__group">
-              <h3>
-                {t.collection.storyLabel} <span>5 × 11</span>
-              </h3>
-              <ul>
-                {t.collection.storySeries.map((s) => (
-                  <li key={s.name}>
-                    <strong>{s.name}</strong>
-                    <span>{s.req}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="series__group series__group--skill">
-              <h3>
-                {t.collection.skillLabel} <span>10 × 11</span>
-              </h3>
-              <ul>
-                {t.collection.skillSeries.map((s) => (
-                  <li key={s.name}>
-                    <strong>{s.name}</strong>
-                    <span>{s.req}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
           <div className="workshop">
             <div>
               <h3>{t.collection.workshopTitle}</h3>
@@ -221,17 +192,6 @@ export default function DiskoVolt() {
             <h2 id="dv-physics-title">{t.physics.title}</h2>
             <p>{t.physics.text}</p>
           </div>
-          <dl className="spec-grid">
-            {t.physics.specs.map((s) => (
-              <div key={s.label}>
-                <dd>{s.value}</dd>
-                <dt>
-                  <strong>{s.label}</strong>
-                  <span>{s.detail}</span>
-                </dt>
-              </div>
-            ))}
-          </dl>
         </div>
       </section>
 
