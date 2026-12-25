@@ -49,7 +49,7 @@ export const legal = {
         },
         {
           "title": "8a. How to Delete Your Data",
-          "text": "Most of STOP's data — coins, progress, and settings — is stored locally on your device. You can remove it at any time by clearing the app's storage in your device settings, or by uninstalling the app. The anonymous gameplay data described in Section 4 (words that were not recognized as valid) is not linked to your identity, device, or account in any way, so it cannot be traced back to a specific player or deleted individually on request. We retain this anonymous data only for as long as needed to improve STOP's word lists. If you have questions about this data or would like to raise a concern, contact us at contact@lavueltalabs.com."
+          "text": "Most of STOP's data (coins, progress, and settings) is stored locally on your device. You can remove it at any time by clearing the app's storage in your device settings, or by uninstalling the app. The anonymous gameplay data described in Section 4 (words that were not recognized as valid) is not linked to your identity, device, or account in any way, so it cannot be traced back to a specific player or deleted individually on request. We retain this anonymous data only for as long as needed to improve STOP's word lists. If you have questions about this data or would like to raise a concern, contact us at contact@lavueltalabs.com."
         },
         {
           "title": "9. Contact",
@@ -191,7 +191,7 @@ export const legal = {
         },
         {
           "title": "8a. Cómo Borrar Tus Datos",
-          "text": "La mayoría de los datos de STOP — monedas, progreso y configuraciones — se guardan localmente en tu dispositivo. Puedes eliminarlos en cualquier momento borrando el almacenamiento de la app desde los ajustes de tu dispositivo, o desinstalando la app. Los datos anónimos de juego descritos en la Sección 4 (palabras que no fueron reconocidas como válidas) no están vinculados a tu identidad, dispositivo ni cuenta de ninguna forma, por lo que no se pueden rastrear hasta un jugador específico ni borrar individualmente a solicitud. Conservamos estos datos anónimos solo el tiempo necesario para mejorar las listas de palabras de STOP. Si tienes preguntas sobre estos datos o quieres plantear alguna inquietud, contáctanos en contact@lavueltalabs.com."
+          "text": "La mayoría de los datos de STOP (monedas, progreso y configuraciones) se guardan localmente en tu dispositivo. Puedes eliminarlos en cualquier momento borrando el almacenamiento de la app desde los ajustes de tu dispositivo, o desinstalando la app. Los datos anónimos de juego descritos en la Sección 4 (palabras que no fueron reconocidas como válidas) no están vinculados a tu identidad, dispositivo ni cuenta de ninguna forma, por lo que no se pueden rastrear hasta un jugador específico ni borrar individualmente a solicitud. Conservamos estos datos anónimos solo el tiempo necesario para mejorar las listas de palabras de STOP. Si tienes preguntas sobre estos datos o quieres plantear alguna inquietud, contáctanos en contact@lavueltalabs.com."
         },
         {
           "title": "9. Contacto",

@@ -234,13 +234,6 @@ button {
   color: var(--brand);
 }
 
-.eyebrow::before {
-  content: "";
-  width: 22px;
-  height: 3px;
-  border-radius: 3px;
-  background: currentColor;
-}
 
 .eyebrow--volt {
   color: var(--volt);

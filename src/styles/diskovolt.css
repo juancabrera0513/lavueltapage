@@ -883,9 +883,23 @@
 
 .tables img {
   width: 100%;
-  aspect-ratio: 5 / 4;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   transition: transform 0.4s ease;
+}
+
+.tables__featured {
+  grid-column: 1 / -1;
+}
+
+.tables__featured img {
+  aspect-ratio: 21 / 9;
+}
+
+@media (max-width: 640px) {
+  .tables__featured img {
+    aspect-ratio: 16 / 9;
+  }
 }
 
 .tables li:hover img {

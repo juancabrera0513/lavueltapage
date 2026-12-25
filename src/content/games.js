@@ -110,7 +110,7 @@ export const games = {
         { title: "Arma tu partida", text: "Elige el modo, la dificultad, el testamento y la categoría de personajes." },
         { title: "Lee la pista", text: "«Dios me pidió construir algo muy grande.» ¿Quién soy?" },
         { title: "Elige tu respuesta", text: "Cuatro opciones, una correcta. Piensa antes de tocar." },
-        { title: "Descubre la cita", text: "Al responder ves el personaje y la referencia bíblica, como Génesis 6–9." }
+        { title: "Descubre la cita", text: "Al responder ves el personaje y la referencia bíblica, como Génesis 6-9." }
       ],
       featuresTitle: "Lo que trae",
       features: [
@@ -142,7 +142,7 @@ export const games = {
         { title: "Set up your game", text: "Choose the mode, difficulty, testament and character category." },
         { title: "Read the clue", text: "“God asked me to build something very big.” Who am I?" },
         { title: "Pick your answer", text: "Four options, one right answer. Think before you tap." },
-        { title: "See the reference", text: "After answering you see the character and the reference, like Genesis 6–9." }
+        { title: "See the reference", text: "After answering you see the character and the reference, like Genesis 6-9." }
       ],
       featuresTitle: "What's inside",
       features: [

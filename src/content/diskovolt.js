@@ -76,6 +76,11 @@ export const VENUES = [
   }
 ];
 
+export const VOLT_ARENA = {
+  image: `${M}/tables/volt-arena.webp`,
+  imageSmall: `${M}/tables/volt-arena-800.webp`
+};
+
 export const TABLES = ["volcan", "mar", "bosque", "glaciar"].map((id) => ({
   id,
   image: `${M}/tables/${id}.webp`
@@ -236,11 +241,12 @@ export const diskovolt = {
       ]
     },
     tables: {
-      eyebrow: "En el taller",
-      title: "Mesas temáticas",
-      text: "Estamos construyendo mesas nuevas con personalidad propia. Así van.",
+      eyebrow: "Más canchas",
+      title: "No todo pasa en la historia",
+      text: "Además de las cuatro sedes del modo historia, DiskoVolt tiene canchas con su propio estilo. La más reciente es Volt Arena, un estadio en plena tormenta eléctrica.",
       names: { volcan: "Volcán", mar: "Mar", bosque: "Bosque", glaciar: "Glaciar" },
-      wip: "En desarrollo"
+      voltArena: "Volt Arena",
+      newBadge: "Nueva"
     },
     modes: {
       eyebrow: "Modos",
@@ -414,11 +420,12 @@ export const diskovolt = {
       ]
     },
     tables: {
-      eyebrow: "In the workshop",
-      title: "Themed tables",
-      text: "We're building new tables with a personality of their own. Here's where they're at.",
+      eyebrow: "More courts",
+      title: "Not everything happens in the story",
+      text: "Beyond the four story venues, DiskoVolt has courts with a style all their own. The newest one is Volt Arena, a stadium in the middle of an electric storm.",
       names: { volcan: "Volcano", mar: "Sea", bosque: "Forest", glaciar: "Glacier" },
-      wip: "In development"
+      voltArena: "Volt Arena",
+      newBadge: "New"
     },
     modes: {
       eyebrow: "Modes",

@@ -1,5 +1,5 @@
 import { useContent } from "../i18n/LanguageContext";
-import { DV_MEDIA, TABLES, VENUES, diskovolt } from "../content/diskovolt";
+import { DV_MEDIA, TABLES, VENUES, VOLT_ARENA, diskovolt } from "../content/diskovolt";
 import { DISKOVOLT_LINKS, mailto } from "../content/links";
 import usePageMeta from "../components/usePageMeta";
 import Icon from "../components/Icon";
@@ -266,7 +266,7 @@ export default function DiskoVolt() {
         </div>
       </section>
 
-      {/* Themed tables (work in progress) */}
+      {/* Extra courts */}
       <section className="dv-section" aria-labelledby="dv-tables-title">
         <div className="container">
           <header className="section-head section-head--split">
@@ -277,11 +277,23 @@ export default function DiskoVolt() {
             <p>{t.tables.text}</p>
           </header>
           <ul className="tables">
+            <li className="tables__featured">
+              <img
+                src={VOLT_ARENA.imageSmall}
+                srcSet={`${VOLT_ARENA.imageSmall} 800w, ${VOLT_ARENA.image} 1600w`}
+                sizes="(min-width: 1200px) 1120px, 100vw"
+                alt={t.tables.voltArena}
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+              <span className="tables__name">{t.tables.voltArena}</span>
+              <span className="badge badge--outline tables__wip">{t.tables.newBadge}</span>
+            </li>
             {TABLES.map((tb) => (
               <li key={tb.id}>
-                <img src={tb.image} alt={t.tables.names[tb.id]} width="800" height="640" loading="lazy" />
+                <img src={tb.image} alt={t.tables.names[tb.id]} width="960" height="540" loading="lazy" />
                 <span className="tables__name">{t.tables.names[tb.id]}</span>
-                <span className="badge badge--outline tables__wip">{t.tables.wip}</span>
               </li>
             ))}
           </ul>

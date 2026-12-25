@@ -99,7 +99,6 @@ export default function About() {
         <div className="rays about-closing__rays" aria-hidden="true" />
         <div className="container about-closing__inner">
           <p className="about-closing__quote">{t.closing}</p>
-          <p className="about-closing__sign">— La Vuelta Labs</p>
           <div className="btn-row">
             <Link className="btn btn--volt" to="/#juegos">
               {t.closingPrimary} <Icon name="arrow" size={18} />
